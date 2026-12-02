@@ -15,6 +15,9 @@
     packages = with pkgs; [
       git
       neovim
+      brave
+      vesktop
+      jellyfin-desktop
     ];
   };
 
