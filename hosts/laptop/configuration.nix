@@ -1,0 +1,36 @@
+{ config, pkgs, ... }:
+{
+  imports = [
+    ./hardware-configuration.nix
+  ];
+
+  networking.hostName = "laptop";
+  networking.networkmanager.enable = true;
+
+  users.users.liwin = {
+    isNormalUser = true;
+    extraGroups = [ "wheel" "networkmanager" ];
+    packages = with pkgs; [
+      git
+      neovim
+    ];
+  };
+
+  boot.loader.limine = {
+    enable = true;
+    efiSupport = true;
+    maxGenerations = 5;
+    extraEntries = ''
+      /Windows
+        protocol: efi
+        path: guid(4b3dbc94-b240-4165-869d-538c522a113d):/EFI/Microsoft/Boot/bootmgfw.efi
+    '';
+  };
+  boot.loader.efi.canTouchEfiVariables = true;
+
+  system.stateVersion = "26.05";
+}
+
+
+
+
