@@ -2,6 +2,7 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ../../modules/netbird.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
