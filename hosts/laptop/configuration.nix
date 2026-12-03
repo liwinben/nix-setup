@@ -14,6 +14,7 @@
   users.users.liwin = {
     isNormalUser = true;
     extraGroups = [ "wheel" "networkmanager" ];
+    shell = pkgs.zsh;
     packages = with pkgs; [
       git
       neovim
@@ -23,6 +24,8 @@
       haruna
     ];
   };
+
+  programs.zsh.enable = true;
 
 # desktop environment
 
@@ -42,6 +45,7 @@
     powerOnBoot = true;
   };
 
+# bootloader
   boot.loader.limine = {
     enable = true;
     efiSupport = true;
