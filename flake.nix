@@ -6,13 +6,21 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    
+    stylix = {
+      url = "github:nix-community/stylix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, home-manager, ... }: {
+      
+
+  outputs = { self, nixpkgs, home-manager, stylix, ... }: {
     nixosConfigurations.laptop = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
         ./hosts/laptop/configuration.nix
+	stylix.nixosModules.stylix
 	home-manager.nixosModules.home-manager
 	{
           home-manager.useGlobalPkgs = true;

@@ -38,6 +38,13 @@
     powerOnBoot = true;
   };
 
+# stylix
+  stylix = {
+    enable = true;
+    enableReleaseChecks = false;
+    image = ../../wallpapers/Beach_desktop.png;
+  };
+
 # bootloader
   boot.loader.limine = {
     enable = true;
