@@ -10,7 +10,6 @@
     haruna
     vesktop
     qbittorrent
-    kitty
     brave
   ];
 
@@ -23,5 +22,10 @@
   programs.starship = {
     enable = true;
     settings = builtins.fromTOML (builtins.readFile ../configs/zsh/starship.toml);
+  };
+
+  programs.kitty = {
+    enable = true;
+    extraConfig = builtins.readFile ../configs/kitty/kitty.conf;
   };
 }
