@@ -19,4 +19,9 @@
     enableCompletion = true;
     initContent = builtins.readFile ../configs/zsh/zshrc;
   };
+
+  programs.starship = {
+    enable = true;
+    settings = builtins.fromTOML (builtins.readFile ../configs/zsh/starship.toml);
+  };
 }
