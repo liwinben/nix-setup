@@ -15,14 +15,6 @@
     isNormalUser = true;
     extraGroups = [ "wheel" "networkmanager" ];
     shell = pkgs.zsh;
-    packages = with pkgs; [
-      git
-      neovim
-      brave
-      vesktop
-      jellyfin-desktop
-      haruna
-    ];
   };
 
   programs.zsh.enable = true;
