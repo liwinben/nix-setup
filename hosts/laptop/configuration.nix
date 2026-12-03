@@ -39,11 +39,11 @@
   };
 
 # stylix
-  stylix = {
-    enable = true;
-    enableReleaseChecks = false;
-    image = ../../wallpapers/Beach_desktop.png;
-  };
+#  stylix = {
+#    enable = true;
+#    enableReleaseChecks = false;
+#    image = ../../wallpapers/Beach_desktop.png;
+#  };
 
 # bootloader
   boot.loader.limine = {

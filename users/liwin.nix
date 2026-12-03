@@ -29,5 +29,5 @@
     extraConfig = builtins.readFile ../configs/kitty/kitty.conf;
   };
 
-  stylix.targets.kitty.enable = true;
+#  stylix.targets.kitty.enable = true;
 }
