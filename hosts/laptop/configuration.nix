@@ -29,6 +29,7 @@
     elisa
     okular
     discover
+    konsole
   ];
 
 # bluetooth
