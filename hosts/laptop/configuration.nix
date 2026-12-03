@@ -2,6 +2,7 @@
 {
   imports = [
     ./hardware-configuration.nix
+    ../../modules/fonts.nix
     ../../modules/netbird.nix
   ];
 
