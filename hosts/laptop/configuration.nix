@@ -4,6 +4,7 @@
     ./hardware-configuration.nix
     ../../modules/fonts.nix
     ../../modules/netbird.nix
+    ../../modules/stylix.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -37,13 +38,6 @@
     enable = true;
     powerOnBoot = true;
   };
-
-# stylix
-#  stylix = {
-#    enable = true;
-#    enableReleaseChecks = false;
-#    image = ../../wallpapers/Beach_desktop.png;
-#  };
 
 # bootloader
   boot.loader.limine = {
