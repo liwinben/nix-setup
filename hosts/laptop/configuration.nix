@@ -5,6 +5,7 @@
     ../../modules/fonts.nix
     ../../modules/netbird.nix
     ../../modules/stylix.nix
+    ../../modules/keyd.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
