@@ -8,22 +8,22 @@
     image = ../wallpapers/Beach_desktop.png; 
 
     base16Scheme = {
-      base00 = "090b0f";
-      base01 = "14171f";
-      base02 = "212530";
-      base03 = "757781";
-      base04 = "8f9aa8";
-      base05 = "b0b2be";
-      base06 = "d5d0df";
-      base07 = "f9daf4";
-      base08 = "cab8bd";
-      base09 = "f7d7c8";
-      base0A = "f0d7d5";
-      base0B = "aacbed";
-      base0C = "9dc3e9";
-      base0D = "a6b2c1";
-      base0E = "cfcada";
-      base0F = "f8d5f2";
+      base00 = "0e1721";
+      base01 = "182433";
+      base02 = "253447";
+      base03 = "5d6772";
+      base04 = "8f9aa6";
+      base05 = "c2c5c7";
+      base06 = "d5d8da";
+      base07 = "e8ebed";
+      base08 = "D0B9B8";
+      base09 = "73A5C6";
+      base0A = "8DB0C7";
+      base0B = "5F9CC4";
+      base0C = "8DB0C7";
+      base0D = "6E94B3";
+      base0E = "9E9FAC";
+      base0F = "D0B9B8";
     };
 
     targets.fontconfig.enable = false;
