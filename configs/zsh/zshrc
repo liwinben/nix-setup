@@ -15,3 +15,5 @@ setopt appendhistory
 setopt sharehistory
 setopt hist_ignore_dups
 setopt hist_save_no_dups
+
+alias clear='clear -T xterm-256color'
