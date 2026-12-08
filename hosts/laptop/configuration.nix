@@ -3,7 +3,7 @@
   imports = [
     ./hardware-configuration.nix
     ../../modules/fonts.nix
-    ../../modules/netbird.nix
+    ../../modules/vpn.nix
     ../../modules/stylix.nix
     ../../modules/keyd.nix
   ];
