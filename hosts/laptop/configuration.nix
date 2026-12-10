@@ -7,6 +7,7 @@
     ../../modules/stylix.nix
     ../../modules/keyd.nix
     ../../modules/kde.nix
+    ../../modules/hyprland.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
