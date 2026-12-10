@@ -30,6 +30,12 @@ hl.bind("SUPER + SHIFT + 8", hl.dsp.window.move({ workspace = 8, follow = true }
 hl.bind("SUPER + SHIFT + 9", hl.dsp.window.move({ workspace = 9, follow = true }))
 hl.bind("SUPER + SHIFT + 0", hl.dsp.window.move({ workspace = 10, follow = true }))
 
+-- Move active window
+hl.bind("SUPER + SHIFT + H", hl.dsp.window.move({ direction = "l" }))
+hl.bind("SUPER + SHIFT + L", hl.dsp.window.move({ direction = "r" }))
+hl.bind("SUPER + SHIFT + K", hl.dsp.window.move({ direction = "u" }))
+hl.bind("SUPER + SHIFT + J", hl.dsp.window.move({ direction = "d" }))
+
 -- AppLauncher
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty"))
 hl.bind("SUPER + B", hl.dsp.exec_cmd("brave"))
@@ -37,7 +43,7 @@ hl.bind("SUPER + D", hl.dsp.exec_cmd("vesktop"))
 hl.bind("SUPER + M", hl.dsp.exec_cmd("jellyfin-desktop"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("kitty -e yazi"))
 
---volume
+-- Volume
 hl.bind("SUPER + ALT + V", hl.dsp.submap("volume"))
 hl.define_submap("volume", function()
   hl.bind("U", hl.dsp.exec_cmd("wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+"), { repeating = true, locked = true })
@@ -46,7 +52,7 @@ hl.define_submap("volume", function()
   hl.bind("Escape", hl.dsp.submap("reset"))
 end)
 
---brightness
+-- Brightness
 hl.bind("SUPER + ALT + B", hl.dsp.submap("brightness"))
 hl.define_submap("brightness", function()
   hl.bind("U", hl.dsp.exec_cmd("brightnessctl -d intel_backlight set 5%+"), { locked = true, repeating = true })
