@@ -29,6 +29,14 @@
     extraConfig = builtins.readFile ../configs/kitty/kitty.conf;
   };
 
+  gtk = {
+    enable = true;
+    font = {
+      name= "JetBrainsMono Nerd Font";
+      size = 10;
+    };
+  };
+
 #  stylix.targets = {
 #    kitty.enable = true;
 #    kde.enable = false;
