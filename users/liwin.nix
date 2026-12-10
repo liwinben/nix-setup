@@ -29,12 +29,12 @@
     extraConfig = builtins.readFile ../configs/kitty/kitty.conf;
   };
 
-  stylix.targets = {
-    kitty.enable = true;
-    kde.enable = false;
-    gtk.fonts.enable = false;
-    qt.fonts.enable = false;
-  };
+#  stylix.targets = {
+#    kitty.enable = true;
+#    kde.enable = false;
+#    gtk.fonts.enable = false;
+#    qt.fonts.enable = false;
+#  };
 
   wayland.windowManager.hyprland = {
     enable = true;
