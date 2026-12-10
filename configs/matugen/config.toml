@@ -4,3 +4,7 @@
 input_path = "~/.config/matugen/hyprland.lua"
 output_path = "~/.config/hypr/colors.lua"
 
+[templates.kitty]
+input_path = "~/.config/matugen/kitty.conf"
+output_path = "~/.config/kitty/colors-matugen.conf"
+post_hook = "pkill -SIGUSR1 kitty || true"
