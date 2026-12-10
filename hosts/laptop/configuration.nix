@@ -8,6 +8,7 @@
     ../../modules/keyd.nix
     ../../modules/kde.nix
     ../../modules/hyprland.nix
+    ../../modules/brightness.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -17,7 +18,7 @@
 
   users.users.liwin = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "networkmanager" ];
+    extraGroups = [ "wheel" "networkmanager" "video" ];
     shell = pkgs.zsh;
   };
 
