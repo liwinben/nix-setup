@@ -11,6 +11,7 @@
     vesktop
     qbittorrent
     brave
+    yazi
     awww
     matugen
   ];
