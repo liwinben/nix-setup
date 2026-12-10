@@ -1,3 +1,7 @@
+hl.on("hyprland.start", function()
+  hl.exec_cmd("awww-daemon")
+  hl.exec_cmd("sleep 0.5 && awww img /home/liwin/nix-setup/wallpapers/Beach_desktop.png")
+end)
 -- natural scroll
 hl.config({
   input = {
