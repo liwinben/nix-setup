@@ -1,3 +1,12 @@
+-- natural scroll
+hl.config({
+  input = {
+    touchpad = {
+      natural_scroll = true,
+    },
+  },
+})
+
 -- rounded borders
 hl.config({
   general = {
