@@ -6,6 +6,7 @@
     ../../modules/vpn.nix
     ../../modules/stylix.nix
     ../../modules/keyd.nix
+    ../../modules/kde.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -20,19 +21,6 @@
   };
 
   programs.zsh.enable = true;
-
-# desktop environment
-
-  services.displayManager.sddm.enable = true;
-  services.displayManager.sddm.wayland.enable = true;
-  services.desktopManager.plasma6.enable = true;
-  programs.kde-pim.enable = false;
-  environment.plasma6.excludePackages = with pkgs.kdePackages; [
-    elisa
-    okular
-    discover
-    konsole
-  ];
 
 # bluetooth
   hardware.bluetooth = {
