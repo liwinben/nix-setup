@@ -11,6 +11,8 @@
     vesktop
     qbittorrent
     brave
+    awww
+    matugen
   ];
 
   programs.zsh = {
@@ -56,5 +58,8 @@
     source = ../configs/hypr;
     recursive = true;
     force = true;
+  };
+  xdg.configFile."matugen" = {
+    source = ../configs/matugen;
   };
 }
