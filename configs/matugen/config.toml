@@ -1,0 +1,6 @@
+[config]
+
+[templates.hyprland]
+input_path = "~/.config/matugen/hyprland.lua"
+output_path = "~/.config/hypr/colors.lua"
+
