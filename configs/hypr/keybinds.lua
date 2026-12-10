@@ -38,9 +38,13 @@ hl.bind("SUPER + M", hl.dsp.exec_cmd("jellyfin-desktop"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("kitty -e yazi"))
 
 --volume
-hl.bind("SUPER + CTRL + V + U", hl.dsp.exec_cmd("wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+"), { repeat_key = true, locked = true })
-hl.bind("SUPER + CTRL + V + D", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"), { repeat_key = true, locked = true })
-hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"), { repeat_key = true, locked = true })
+hl.bind("SUPER + ALT + V", hl.dsp.submap("volume"))
+hl.define_submap("volume", function()
+  hl.bind("U", hl.dsp.exec_cmd("wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+"), { repeating = true, locked = true })
+  hl.bind("D", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-"), { repeating = true, locked = true })
+  hl.bind("XF86AudioMute", hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle"), { locked = true })
+  hl.bind("Escape", hl.dsp.submap("reset"))
+end)
 
 --brightness
 hl.bind("SUPER + ALT + B", hl.dsp.submap("brightness"))
