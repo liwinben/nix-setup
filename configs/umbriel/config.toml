@@ -6,6 +6,10 @@ files = [
   "workspace.toml",
 ]
 
+[input.cursor]
+theme = "McMojave-cursors"
+size = 24
+
 [include.optional]
 files = [
   "/home/liwin/.config/umbriel/noctalia.toml",
