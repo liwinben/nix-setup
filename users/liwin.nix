@@ -13,7 +13,7 @@
     brave
     yazi
     awww
-    matugen
+#    matugen
   ];
 
   programs.zsh = {
@@ -74,10 +74,10 @@
   #   recursive = true;
   #   force = true;
   # };
-  xdg.configFile."matugen" = {
-    source = ../configs/matugen;
-  };
-
+  # xdg.configFile."matugen" = {
+  #   source = ../configs/matugen;
+  # };
+  #
   xdg.configFile."umbriel" = {
     source = ../configs/umbriel;
   };
