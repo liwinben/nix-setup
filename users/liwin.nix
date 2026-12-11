@@ -61,19 +61,19 @@
 #    qt.fonts.enable = false;
 #  };
 
-  wayland.windowManager.hyprland = {
-    enable = true;
-    package = null;
-    portalPackage = null;
-    systemd.enable = false;
-    configType = "lua";
-    };
-
-  xdg.configFile."hypr" = {
-    source = ../configs/hypr;
-    recursive = true;
-    force = true;
-  };
+  # wayland.windowManager.hyprland = {
+  #   enable = true;
+  #   package = null;
+  #   portalPackage = null;
+  #   systemd.enable = false;
+  #   configType = "lua";
+  #   };
+  #
+  # xdg.configFile."hypr" = {
+  #   source = ../configs/hypr;
+  #   recursive = true;
+  #   force = true;
+  # };
   xdg.configFile."matugen" = {
     source = ../configs/matugen;
   };
