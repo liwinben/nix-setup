@@ -6,7 +6,7 @@
     ../../modules/vpn.nix
 #    ../../modules/stylix.nix
     ../../modules/keyd.nix
-    ../../modules/hyprland.nix
+    ../../modules/umbriel.nix
     ../../modules/brightness.nix
   ];
 
