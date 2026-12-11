@@ -29,6 +29,8 @@
     powerOnBoot = true;
   };
 
+  services.upower.enable = true;
+
 # bootloader
   boot.loader.limine = {
     enable = true;
