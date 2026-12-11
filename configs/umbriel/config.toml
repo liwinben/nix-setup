@@ -6,5 +6,10 @@ files = [
   "workspace.toml",
 ]
 
+[include.optional]
+files = [
+  "/home/liwin/.config/umbriel/noctalia.toml",
+]
+
 [input.touchpad]
 natural_scroll = true

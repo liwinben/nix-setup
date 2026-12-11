@@ -80,5 +80,7 @@
   #
   xdg.configFile."umbriel" = {
     source = ../configs/umbriel;
+    recursive = true;
+    force = true;
   };
 }
