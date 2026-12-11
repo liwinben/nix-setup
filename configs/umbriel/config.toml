@@ -1,6 +1,7 @@
 [include]
 files = [
   "keybinds.toml",
+  "workspace.toml",
 ]
 
 [input.touchpad]

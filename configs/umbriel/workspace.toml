@@ -1,0 +1,3 @@
+[workspaces]
+back_and_forth = false
+cross_output_switch = "focus"
