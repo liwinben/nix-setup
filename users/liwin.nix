@@ -27,6 +27,11 @@
     settings = builtins.fromTOML (builtins.readFile ../configs/zsh/starship.toml);
   };
 
+  programs.umbriel = {
+    enable = true;
+    settings = builtins.fromTOML (builtins.readFile ../configs/umbriel/config.toml);
+  };
+
   programs.noctalia = {
     enable = true;
     settings = builtins.fromTOML (builtins.readFile ../configs/noctalia/config.toml);
@@ -71,5 +76,9 @@
   };
   xdg.configFile."matugen" = {
     source = ../configs/matugen;
+  };
+
+  xdg.configFile."umbriel" = {
+    source = ../configs/umbriel;
   };
 }
