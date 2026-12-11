@@ -1,8 +1,12 @@
 { config, pkgs, ... }:
 {
-  services.displayManager.sddm = {
+  services.displayManager.noctalia-greeter = {
     enable = true;
-    wayland.enable = true;
+    passwordlessSyncUsers = [ "liwin" ];
+    settings = {
+      session.default = "umbriel";
+      user.default = "liwin";
+    };
   };
 
   programs.umbriel.enable = true;

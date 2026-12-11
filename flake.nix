@@ -17,6 +17,11 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    noctalia-greeter = {
+      url = "github:noctalia-dev/noctalia-greeter";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     serbinjulius = {
       url = "github:serbinjulius/system?dir=nix";
       inputs.nixpkgs.follows = "nixpkgs";
