@@ -11,6 +11,11 @@
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    serbinjulius = {
+      url = "github:serbinjulius/system?dir=nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     
 #    stylix = {
 #      url = "github:nix-community/stylix";
@@ -20,7 +25,7 @@
 
      
 
-  outputs = { self, nixpkgs, home-manager, noctalia, ... }: {
+  outputs = { self, nixpkgs, home-manager, noctalia, serbinjulius, ... }: {
     nixosConfigurations.laptop = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -37,6 +42,7 @@
 	    ];
 	  };
 	}
+	{ home-manager.users.liwin.home.packages = [ serbinjulius.packages.x86_64-linux.navitui ]; }
       ];
     };
   };
