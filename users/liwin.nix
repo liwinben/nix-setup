@@ -27,6 +27,11 @@
     settings = builtins.fromTOML (builtins.readFile ../configs/zsh/starship.toml);
   };
 
+  programs.noctalia = {
+    enable = true;
+    settings = builtins.fromTOML (builtins.readFile ../configs/noctalia/config.toml);
+  };
+
   programs.kitty = {
     enable = true;
     extraConfig = builtins.readFile ../configs/kitty/kitty.conf;

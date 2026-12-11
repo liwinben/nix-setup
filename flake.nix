@@ -6,6 +6,11 @@
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    noctalia = {
+      url = "github:noctalia-dev/noctalia";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
     
 #    stylix = {
 #      url = "github:nix-community/stylix";
@@ -15,7 +20,7 @@
 
      
 
-  outputs = { self, nixpkgs, home-manager, ... }: {
+  outputs = { self, nixpkgs, home-manager, noctalia, ... }: {
     nixosConfigurations.laptop = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -26,7 +31,10 @@
           home-manager.useGlobalPkgs = true;
 	  home-manager.useUserPackages = true;
 	  home-manager.users.liwin = {
-            imports = [ ./users/liwin.nix ];
+            imports = [
+	      ./users/liwin.nix
+	      noctalia.homeModules.default
+	    ];
 	  };
 	}
       ];
