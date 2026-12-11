@@ -1,5 +1,6 @@
 [include]
 files = [
+  "autostart.toml",
   "monitors.toml",
   "keybinds.toml",
   "workspace.toml",
