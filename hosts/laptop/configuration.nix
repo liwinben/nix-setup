@@ -29,6 +29,10 @@
     powerOnBoot = true;
   };
 
+  services.logind.settings.Login = {
+    HandlePowerKey = "ignore";
+  };
+
   services.upower.enable = true;
 
 # bootloader

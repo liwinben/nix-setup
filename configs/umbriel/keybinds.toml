@@ -1,10 +1,13 @@
 [keybinds]
 
+# Power button
+"XF86PowerOff" = { action = "spawn noctalia msg panel-toggle session", repeat = false }
+
 # Close and kill windows
 "Mod+C" = { action = "window-close", repeat = false }
 "Mod+Shift+C" = { action = "window-kill", repeat = false }
 
-# switch betwee dwindle and scrolling
+# Switch betwee dwindle and scrolling
 "Mod+Alt+L" = { action = "workspace-set-layout toggle dwindle scrolling", repeat = false }
 
 # Window focus
