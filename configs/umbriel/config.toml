@@ -2,3 +2,6 @@
 files = [
   "keybinds.toml",
 ]
+
+[input.touchpad]
+natural_scroll = true
