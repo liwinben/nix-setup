@@ -73,6 +73,18 @@
     recursive = true;
     force = true;
   };
+
+  services.hyprpaper = {
+    enable = true;
+    settings = {
+      wallpaper = [
+        {
+          monitor = "";
+	  path = "${../wallpapers/Beach_desktop.png}";
+	}
+      ];
+    };
+  };
   # xdg.configFile."matugen" = {
   #   source = ../configs/matugen;
   # };
