@@ -12,6 +12,7 @@
     qbittorrent
     brave
     yazi
+    wallust
 #    matugen
   ];
 
