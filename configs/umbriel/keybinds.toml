@@ -52,6 +52,7 @@
 "Mod+D" = { action = "spawn vesktop", repeat = false }
 "Mod+M" = { action = "spawn jellyfin-desktop", repeat = false }
 "Mod+F" = { action = "spawn kitty -e yazi", repeat = false }
+"Mod+N" = { action = "spawn kitty -e navitui", repeat = false }
 
 # Volume submap
 "Mod+Alt+V" = { action = "submap volume", repeat = false }
