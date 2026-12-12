@@ -2,6 +2,7 @@
 files = [
   "autostart.toml",
   "monitors.toml",
+  "windowrule.toml",
   "keybinds.toml",
   "workspace.toml",
 ]
@@ -17,3 +18,13 @@ files = [
 
 [input.touchpad]
 natural_scroll = true
+
+[appearance.blur]
+enabled = true
+optimized = true
+passes = 3
+radius = 10
+noise = 0.02
+brightness = 0.9
+contrast = 0.9
+saturation = 1.1
