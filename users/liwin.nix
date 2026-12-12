@@ -13,6 +13,7 @@
     brave
     yazi
     wallust
+    playerctl
 #    matugen
   ];
 
