@@ -19,6 +19,9 @@ files = [
 [input.touchpad]
 natural_scroll = true
 
+[appearance]
+border_width = 0
+
 [appearance.blur]
 enabled = true
 optimized = true
