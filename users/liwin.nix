@@ -13,6 +13,7 @@
     brave
     yazi
     awww
+    python3
 #    matugen
   ];
 
