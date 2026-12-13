@@ -28,11 +28,6 @@
     settings = builtins.fromTOML (builtins.readFile ../configs/zsh/starship.toml);
   };
 
-  programs.umbriel = {
-    enable = true;
-    settings = builtins.fromTOML (builtins.readFile ../configs/umbriel/config.toml);
-  };
-
   programs.noctalia = {
     enable = true;
     settings = builtins.fromTOML (builtins.readFile ../configs/noctalia/config.toml);
@@ -97,9 +92,4 @@
   #   source = ../configs/matugen;
   # };
   #
-  xdg.configFile."umbriel" = {
-    source = ../configs/umbriel;
-    recursive = true;
-    force = true;
-  };
 }

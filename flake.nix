@@ -7,11 +7,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    umbriel = {
-      url = "github:noctalia-dev/umbriel";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     noctalia = {
       url = "github:noctalia-dev/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -35,7 +30,7 @@
 
      
 
-  outputs = { self, nixpkgs, home-manager, umbriel, noctalia, serbinjulius, ... }: {
+  outputs = { self, nixpkgs, home-manager, noctalia, serbinjulius, ... }: {
     nixosConfigurations.laptop = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -48,7 +43,6 @@
 	  home-manager.users.liwin = {
             imports = [
 	      ./users/liwin.nix
-	      umbriel.homeModules.default
 	      noctalia.homeModules.default
 	    ];
 	  };
