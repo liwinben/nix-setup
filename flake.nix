@@ -7,16 +7,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    noctalia = {
-      url = "github:noctalia-dev/noctalia";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
-    noctalia-greeter = {
-      url = "github:noctalia-dev/noctalia-greeter";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     serbinjulius = {
       url = "github:serbinjulius/system?dir=nix";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -30,7 +20,7 @@
 
      
 
-  outputs = { self, nixpkgs, home-manager, noctalia, serbinjulius, ... }: {
+  outputs = { self, nixpkgs, home-manager, serbinjulius, ... }: {
     nixosConfigurations.laptop = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -43,7 +33,6 @@
 	  home-manager.users.liwin = {
             imports = [
 	      ./users/liwin.nix
-	      noctalia.homeModules.default
 	    ];
 	  };
 	}
