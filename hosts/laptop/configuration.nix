@@ -4,7 +4,6 @@
     ./hardware-configuration.nix
     ../../modules/fonts.nix
     ../../modules/vpn.nix
-#    ../../modules/stylix.nix
     ../../modules/keyd.nix
     ../../modules/hyprland.nix
     ../../modules/brightness.nix
