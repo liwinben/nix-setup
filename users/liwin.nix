@@ -76,6 +76,12 @@
     force = true;
   };
 
+  xdg.configFile."theme" = {
+    source = ../themes;
+    recursive = true;
+    force = true;
+  };
+
   services.hyprpaper = {
     enable = true;
     settings = {
