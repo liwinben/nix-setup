@@ -14,7 +14,6 @@
     yazi
     wallust
     playerctl
-#    matugen
   ];
 
   programs.zsh = {
@@ -83,8 +82,4 @@
       ];
     };
   };
-  # xdg.configFile."matugen" = {
-  #   source = ../configs/matugen;
-  # };
-  #
 }
