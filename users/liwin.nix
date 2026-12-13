@@ -12,7 +12,6 @@
     qbittorrent
     brave
     yazi
-    wallust
     playerctl
   ];
 
@@ -54,12 +53,6 @@
 
   xdg.configFile."hypr" = {
     source = ../configs/hypr;
-    recursive = true;
-    force = true;
-  };
-
-  xdg.configFile."theme" = {
-    source = ../themes;
     recursive = true;
     force = true;
   };

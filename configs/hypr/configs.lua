@@ -1,5 +1,3 @@
-local colors = dofile(os.getenv("HOME") .. "/.config/theme/colors-hyprland.lua")
-
 -- natural scroll
 hl.config({
   input = {
@@ -16,8 +14,8 @@ hl.config({
     gaps_out = 10,
     border_size = 2,
     col = {
-      active_border = { colors = { colors.color4, colors.color5 }, angle = 45 },
-      inactive_border = colors.color8,
+      active_border = { colors = { "rgba(89b4faff)", "rgba(b4befeff)" }, angle = 45 },
+      inactive_border = "rgba(595959aa)",
     },
   },
 
