@@ -24,7 +24,7 @@
 	  home-manager.useUserPackages = true;
 	  home-manager.users.liwin = {
             imports = [
-	      ./users/liwin.nix
+	      ./home/users/liwin.nix
 	    ];
 	  };
 	}
