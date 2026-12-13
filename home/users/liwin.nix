@@ -2,6 +2,13 @@
 {
   home.stateVersion = "26.05";
 
+  imports = [
+    ../modules/zsh.nix
+    ../modules/starship.nix
+    ../modules/kitty.nix
+    ../modules/hyprland.nix
+  ];
+
   home.packages = with pkgs; [
     git
     neovim
@@ -15,22 +22,6 @@
     playerctl
   ];
 
-  programs.zsh = {
-    enable = true;
-    enableCompletion = true;
-    initContent = builtins.readFile ../configs/zsh/zshrc;
-  };
-
-  programs.starship = {
-    enable = true;
-    settings = builtins.fromTOML (builtins.readFile ../configs/zsh/starship.toml);
-  };
-
-  programs.kitty = {
-    enable = true;
-    extraConfig = builtins.readFile ../configs/kitty/kitty.conf;
-  };
-
   gtk = {
     enable = true;
     theme = {
@@ -42,19 +33,4 @@
       size = 10;
     };
   };
-
-  wayland.windowManager.hyprland = {
-    enable = true;
-    package = null;
-    portalPackage = null;
-    systemd.enable = false;
-    configType = "lua";
-  };
-
-  xdg.configFile."hypr" = {
-    source = ../configs/hypr;
-    recursive = true;
-    force = true;
-  };
-
 }
