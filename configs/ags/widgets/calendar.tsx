@@ -11,6 +11,7 @@ export default function Calendar() {
     })
 
     window.set_name("calendar")
+    window.add_css_class("popup")
 
     const calendar = new Gtk.Calendar()
 

@@ -1,0 +1,62 @@
+@import url("file:///home/liwin/.config/theme/colors-waybar.css");
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    color: @foreground;
+}
+
+/* popup appearance */
+window.popup {
+    background-color: alpha(@background, 0.85);
+    border: 1px solid alpha(@accent, 0.35);
+    border-radius: 12px;
+}
+
+/* calendar */
+calendar {
+    background: transparent;
+    border: none;
+    padding: 8px;
+}
+
+calendar header {
+    background: transparent;
+    border: none;
+    padding: 6px;
+    font-weight: bold;
+}
+
+calendar header button {
+    background: transparent;
+    border: none;
+    border-radius: 6px;
+}
+
+calendar header button:hover {
+    background-color: alpha(@accent, 0.20);
+}
+
+calendar grid label {
+    padding: 8px;
+    border-radius: 6px;
+}
+
+calendar label.day-name {
+    color: @accent;
+    font-weight: bold;
+}
+
+calendar label.other-month {
+    color: alpha(@foreground, 0.35);
+}
+
+calendar label.today {
+    background-color: alpha(@accent, 0.25);
+    font-weight: bold;
+}
+
+calendar label:selected {
+    background-color: @accent;
+    color: @background;
+}
