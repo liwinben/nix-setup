@@ -8,6 +8,7 @@
     ../modules/starship.nix
     ../modules/kitty.nix
     ../modules/hyprland.nix
+    ../modules/waybar.nix
     ../modules/awww.nix
     ../modules/wallust.nix
   ];
