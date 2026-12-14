@@ -26,3 +26,7 @@ rofi.target = "~/.config/theme/colors-rofi.rasi"
 # swaync
 swaync.template = "colors-swaync.css"
 swaync.target = "~/.config/theme/colors-swaync.css"
+
+# hyprlock
+hyprlock.template = "colors-hyprlock.conf"
+hyprlock.target = "~/.config/theme/colors-hyprlock.conf"
