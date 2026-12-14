@@ -1,8 +1,25 @@
 { config, pkgs, ... }:
 {
-  environment.systemPackages = with pkgs; [
-    brightnessctl
-  ];
+# audio
+  security.rtkit.enable = true;
 
-  services.udev.packages = [ pkgs.brightnessctl ];
+  services.pipewire = {
+    enable = true;
+    alsa.enable = true;
+    pulse.enable = true;
+    wireplumber.enable = true;
+  };
+
+# bluetooth
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = true;
+  };
+
+# power and battery
+  services.upower.enable = true;
+  services.power-profiles-daemon.enable = true;
+
+# security
+  security.polkit.enable = true;
 }

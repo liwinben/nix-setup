@@ -22,17 +22,9 @@
 
   programs.zsh.enable = true;
 
-# bluetooth
-  hardware.bluetooth = {
-    enable = true;
-    powerOnBoot = true;
-  };
-
   services.logind.settings.Login = {
     HandlePowerKey = "ignore";
   };
-
-  services.upower.enable = true;
 
 # bootloader
   boot.loader.limine = {

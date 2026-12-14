@@ -19,7 +19,17 @@
     qbittorrent
     brave
     yazi
+    pavucontrol
+    pamixer
     playerctl
+    brightnessctl
+    wl-clipboard
+    cliphist
+    grim
+    slurp
+    libnotify
+    hyprpolkitagent
+    networkmanagerapplet
   ];
 
   gtk = {

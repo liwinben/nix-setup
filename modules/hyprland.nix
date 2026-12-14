@@ -6,7 +6,6 @@
   };
 
   services.displayManager.defaultSession = "hyprland-uwsm";
-  security.polkit.enable = true;
 
   programs.hyprland = {
     enable = true;
