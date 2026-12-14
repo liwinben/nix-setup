@@ -1,0 +1,294 @@
+
+@import url("/home/liwin/.config/theme/colors-swaync.css");
+
+:root {
+    --notification-icon-size: 32px;
+    --mpris-album-art-icon-size: 76px;
+}
+
+/* reset GTK styling */
+* {
+    all: unset;
+    color: @foreground;
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 500;
+    transition: 200ms;
+}
+
+/* outer transparent windows */
+.blank-window,
+.floating-notifications {
+    background: transparent;
+}
+
+/* control center */
+.control-center {
+    background: alpha(@background, 0.75);
+    border: 1px solid alpha(@accent, 0.35);
+    border-radius: 12px;
+    padding: 12px;
+}
+
+/* media player */
+.widget-mpris {
+    margin: 0 0 12px 0;
+    padding: 0;
+}
+
+.widget-mpris .widget-mpris-player {
+    background: @background;
+    border-radius: 12px;
+    margin: 4px 8px;
+    padding: 0;
+    box-shadow: none;
+}
+
+/* blur album artwork background */
+.widget-mpris-player .mpris-background {
+    filter: blur(16px);
+    border-radius: 12px;
+}
+
+/* dark overlay for reading */
+.widget-mpris-player .mpris-overlay {
+    background-color: alpha(@background, 0.75);
+    border-radius: 12px;
+    padding: 12px;
+    min-height: 110px;
+}
+
+/* album artwork */
+.widget-mpris-player .widget-mpris-album-art {
+    -gtk-icon-size: 76px;
+    min-width: 76px;
+    min-height: 76px;
+    border-radius: 8px;
+    margin-right: 12px;
+}
+
+/* song title */
+.widget-mpris-player .widget-mpris-title {
+    color: @foreground;
+    font-size: 15px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+/* artist and album */
+.widget-mpris-player .widget-mpris-subtitle {
+    color: alpha(@foreground, 0.85);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* playback controls */
+.widget-mpris button {
+    color: @foreground;
+    min-width: 28px;
+    min-height: 28px;
+    padding: 4px;
+    margin: 2px;
+    border-radius: 8px;
+}
+
+.widget-mpris button image {
+    -gtk-icon-size: 20px;
+}
+
+.widget-mpris button:hover {
+    background: alpha(@accent, 0.25);
+}
+
+.widget-mpris button:disabled {
+    color: alpha(@foreground, 0.30);
+}
+
+/* notification title */
+.widget-title {
+    margin: 6px 0 10px 0;
+}
+
+.widget-title > label {
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* clear button */
+.widget-title > button {
+    background: alpha(@accent, 0.20);
+    border-radius: 20px;
+    padding: 5px 12px;
+    font-weight: bold;
+}
+
+.widget-title > button:hover {
+    background: alpha(@accent, 0.40);
+}
+
+/* do Not Disturb */
+.widget-dnd {
+    margin: 4px 0 14px 0;
+    font-weight: bold;
+}
+
+.widget-dnd > switch {
+    background: alpha(@foreground, 0.20);
+    border-radius: 20px;
+    padding: 3px;
+    min-width: 46px;
+    min-height: 20px;
+}
+
+.widget-dnd > switch:checked {
+    background: @accent;
+}
+
+.widget-dnd > switch slider {
+    background: @foreground;
+    border-radius: 20px;
+    min-width: 20px;
+    min-height: 20px;
+}
+
+/* full width notification list */
+.widget-notifications,
+.control-center-list,
+.notification-group,
+.notification-row {
+    background: transparent;
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-shadow: none;
+}
+
+/* notification cards */
+.control-center .notification-row .notification-background {
+    background: alpha(@accent, 0.12);
+    border: 1px solid alpha(@accent, 0.25);
+    border-radius: 10px;
+    margin: 4px 0;
+    padding: 0;
+}
+
+.notification {
+    background: transparent;
+    border: none;
+    border-radius: 10px;
+    box-shadow: none;
+    margin: 0;
+    padding: 0;
+}
+
+.notification-content {
+    padding: 10px;
+}
+
+.notification-row:hover .notification-background {
+    background: alpha(@accent, 0.20);
+}
+
+/* notification text and icons */
+.image {
+    margin-right: 10px;
+    border-radius: 6px;
+}
+
+.summary {
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.body {
+    font-size: 12px;
+    font-weight: normal;
+}
+
+.time {
+    font-size: 10px;
+    color: alpha(@foreground, 0.65);
+    margin-right: 6px;
+}
+
+/* notification actions */
+.notification-action {
+    background: alpha(@accent, 0.15);
+    border-radius: 8px;
+    margin: 4px;
+    padding: 8px;
+}
+
+.notification-action:hover {
+    background: alpha(@accent, 0.30);
+}
+
+/* close button */
+.close-button {
+    background: transparent;
+    border-radius: 6px;
+    padding: 4px;
+    margin: 4px;
+}
+
+.close-button:hover {
+    background: @red;
+    color: @background;
+}
+
+/* notification grouping */
+.notification-group-headers {
+    font-weight: bold;
+    padding: 6px 0;
+}
+
+.notification-group-collapse-button,
+.notification-group-close-all-button {
+    border-radius: 6px;
+    padding: 4px;
+}
+
+.notification-group-collapse-button:hover,
+.notification-group-close-all-button:hover {
+    background: alpha(@accent, 0.20);
+}
+
+/* floating notifications */
+.floating-notifications .notification-row .notification-background {
+    background: alpha(@background, 0.85);
+    border: 1px solid alpha(@accent, 0.35);
+    border-radius: 12px;
+    margin: 8px;
+    padding: 0;
+}
+
+/* critical notifications */
+.notification.critical {
+    border: 1px solid @red;
+}
+
+.notification.critical .summary {
+    color: @red;
+}
+
+/* hide scrollbar */
+.control-center scrollbar {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    opacity: 0;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
+
+.control-center scrollbar slider {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    min-width: 0;
+    min-height: 0;
+    margin: 0;
+    padding: 0;
+}
