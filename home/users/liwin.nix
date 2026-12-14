@@ -12,6 +12,7 @@
     ../modules/awww.nix
     ../modules/wallust.nix
     ../modules/rofi.nix
+    ../modules/ags.nix
   ];
 
   home.packages = with pkgs; [
