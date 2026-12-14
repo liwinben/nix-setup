@@ -34,6 +34,13 @@
       notification-grouping = true;
       transition-time = 200;
 
+      notification-visibility = {
+        battery = {
+          state = "transient";
+	  app-name = "^batsignal$";
+	};
+      };
+
       widgets = [
         "mpris"
         "title"
