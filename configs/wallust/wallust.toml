@@ -7,10 +7,15 @@ threshold = 5
 saturation = 20
 
 [templates]
-#hyprland
+# hyprland
 hyprland.template = "colors-hyprland.lua"
 hyprland.target = "~/.config/theme/colors-hyprland.lua"
 
-#kitty
+# kitty
 kitty.template = "colors-kitty.conf"
 kitty.target = "~/.config/theme/colors-kitty.conf"
+
+# waybar
+# Waybar
+waybar.template = "colors-waybar.css"
+waybar.target = "~/.config/theme/colors-waybar.css"
