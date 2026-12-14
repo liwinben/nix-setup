@@ -1,3 +1,22 @@
+local ok, colors = pcall(
+    dofile,
+    os.getenv("HOME") .. "/.config/theme/colors-hyprland.lua"
+)
+
+-- fallback colors
+if not ok then
+    colors = {
+        color11 = "#89B4FA",
+        color10 = "#B4BEFE",
+        color8 = "#595959",
+    }
+end
+
+-- convert HEX to RGBA
+local function rgba(hex, alpha)
+    return "rgba(" .. hex:gsub("#", "") .. (alpha or "ff") .. ")"
+end
+
 -- natural scroll
 hl.config({
   input = {
@@ -14,8 +33,15 @@ hl.config({
     gaps_out = 10,
     border_size = 2,
     col = {
-      active_border = { colors = { "rgba(89b4faff)", "rgba(b4befeff)" }, angle = 45 },
-      inactive_border = "rgba(595959aa)",
+      active_border = {
+        colors = {
+            rgba(colors.color11),
+            rgba(colors.color10),
+        },
+        angle = 45,
+      },
+
+    inactive_border = rgba(colors.color8, "aa"),
     },
   },
 
