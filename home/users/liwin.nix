@@ -53,6 +53,12 @@
       name = "adw-gtk3-dark";
       package = pkgs.adw-gtk3;
     };
+
+    iconTheme = {
+      name = "Papirus";
+      package = pkgs.papirus-icon-theme;
+    };
+
     font = {
       name= "JetBrainsMono Nerd Font";
       size = 10;
