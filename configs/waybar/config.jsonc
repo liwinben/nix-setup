@@ -120,7 +120,11 @@
     "tray": {
         "icon-size": 17,
         "spacing": 8,
+	"reverse-direction": true,
 	"show-passive-items": false,
-	"ignore-list": ["netbird", "NetBird"]
+	"ignore-list": ["netbird", "NetBird"],
+	"orders": {
+            "nm-applet": 100
+	}
     }
 }
