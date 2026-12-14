@@ -3,6 +3,13 @@ local ok, colors = pcall(
     os.getenv("HOME") .. "/.config/theme/colors-hyprland.lua"
 )
 
+-- Wlogout blur
+hl.layer_rule({
+    match = { namespace = "logout_dialog" },
+    blur = true,
+    ignore_alpha = 0.2,
+})
+
 -- fallback colors
 if not ok then
     colors = {
