@@ -1,0 +1,106 @@
+@import url("/home/liwin/.config/theme/colors-waybar.css");
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 500;
+    min-height: 0;
+    border: none;
+    box-shadow: none;
+    text-shadow: none;
+}
+
+/* floating bar */
+window#waybar {
+    background-color: alpha(@background, 0.80);
+    color: @foreground;
+    border-radius: 12px;
+    border: 1px solid alpha(@accent, 0.35);
+}
+
+/* no capsule backgrounds */
+.modules-left,
+.modules-center,
+.modules-right {
+    background: transparent;
+    padding: 3px 8px;
+}
+
+/* NixOS launcher */
+#custom-logo {
+    color: @accent;
+    font-size: 22px;
+    padding: 0 12px;
+    border-radius: 8px;
+}
+
+/* workspaces */
+#workspaces button {
+    background: transparent;
+    color: @foreground;
+    border-radius: 8px;
+    padding: 0 10px;
+    margin: 3px 2px;
+    transition: all 200ms ease;
+}
+
+#workspaces button.active {
+    background: @accent;
+    color: @background;
+    font-weight: bold;
+}
+
+#workspaces button.urgent {
+    background: @red;
+    color: @background;
+}
+
+#workspaces button:hover {
+    background: alpha(@accent, 0.25);
+}
+
+/* clock */
+#clock {
+    font-size: 14px;
+    font-weight: bold;
+    color: @foreground;
+    padding: 0 14px;
+    border-radius: 8px;
+}
+
+/* right modules */
+#custom-power,
+#battery,
+#backlight,
+#bluetooth,
+#pulseaudio,
+#network {
+    color: @foreground;
+    font-size: 17px;
+    padding: 0 10px;
+    border-radius: 8px;
+    transition: background-color 200ms ease;
+}
+
+/* hover effect */
+#custom-logo:hover,
+#clock:hover,
+#custom-power:hover,
+#battery:hover,
+#backlight:hover,
+#bluetooth:hover,
+#pulseaudio:hover,
+#network:hover {
+    background-color: alpha(@accent, 0.15);
+}
+
+/* tooltips */
+tooltip {
+    background: @background;
+    border: 1px solid alpha(@accent, 0.4);
+    border-radius: 10px;
+}
+
+tooltip label {
+    color: @foreground;
+}
