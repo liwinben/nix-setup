@@ -7,6 +7,7 @@
     ../modules/starship.nix
     ../modules/kitty.nix
     ../modules/hyprland.nix
+    ../modules/awww.nix
   ];
 
   home.packages = with pkgs; [
