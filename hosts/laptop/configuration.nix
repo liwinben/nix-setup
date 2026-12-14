@@ -6,7 +6,7 @@
     ../../modules/vpn.nix
     ../../modules/keyd.nix
     ../../modules/hyprland.nix
-    ../../modules/brightness.nix
+    ../../modules/desktop.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
