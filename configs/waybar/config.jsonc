@@ -21,7 +21,6 @@
     "modules-right": [
 	"tray",
 	"pulseaudio",
-	"bluetooth",
 	"backlight",
         "battery",
 	"custom/power"
@@ -82,14 +81,6 @@
         "tooltip-format": "Brightness: {percent}%",
         "on-scroll-up": "brightnessctl -c backlight set +5%",
         "on-scroll-down": "brightnessctl -c backlight -n 5 set 5%-"
-    },
-
-    "bluetooth": {
-        "format": "󰂯",
-        "format-disabled": "󰂲",
-        "format-off": "󰂲",
-        "format-connected": "󰂱",
-        "tooltip-format-connected": "{device_alias}"
     },
 
     "pulseaudio": {

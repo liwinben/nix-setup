@@ -73,7 +73,6 @@ window#waybar {
 #custom-power,
 #battery,
 #backlight,
-#bluetooth,
 #pulseaudio,
 #tray {
     color: @foreground;
@@ -89,7 +88,6 @@ window#waybar {
 #custom-power:hover,
 #battery:hover,
 #backlight:hover,
-#bluetooth:hover,
 #pulseaudio:hover,
 #tray:hover {
     background-color: alpha(@accent, 0.15);
