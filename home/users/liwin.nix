@@ -9,6 +9,7 @@
     ../modules/kitty.nix
     ../modules/hyprland.nix
     ../modules/waybar.nix
+    ../modules/wlogout.nix
     ../modules/awww.nix
     ../modules/wallust.nix
     ../modules/rofi.nix
