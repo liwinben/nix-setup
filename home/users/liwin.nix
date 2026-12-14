@@ -3,6 +3,7 @@
   home.stateVersion = "26.05";
 
   imports = [
+    ../modules/cursor.nix
     ../modules/zsh.nix
     ../modules/starship.nix
     ../modules/kitty.nix
