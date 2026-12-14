@@ -1,6 +1,9 @@
 hl.bind("SUPER + C", hl.dsp.window.close())
 hl.bind("SUPER + SHIFT + C", hl.dsp.window.kill())
 
+-- Lockscreen
+hl.bind("SUPER + L", hl.dsp.exec_cmd("pidof hyprlock || hyprlock"))
+
 -- Movement
 hl.bind("SUPER + H", hl.dsp.focus({direction = "left"}))
 hl.bind("SUPER + J", hl.dsp.focus({direction = "down"}))
