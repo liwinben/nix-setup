@@ -3,6 +3,7 @@
 {
   programs.wlogout = {
     enable = true;
+    style = ../../configs/wlogout/style.css;
 
     layout = [
       {
@@ -30,5 +31,10 @@
         keybind = "s";
       }
     ];
+  };
+
+  xdg.configFile."wlogout/icons" = {
+    source = "${config.programs.wlogout.package}/share/wlogout/icons";
+    recursive = true;
   };
 }
