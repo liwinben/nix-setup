@@ -11,6 +11,7 @@
     ../modules/waybar.nix
     ../modules/awww.nix
     ../modules/wallust.nix
+    ../modules/rofi.nix
   ];
 
   home.packages = with pkgs; [

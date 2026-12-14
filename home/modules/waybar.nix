@@ -6,8 +6,6 @@
     systemd.targets = [ "graphical-session.target" ];
   };
 
-  programs.rofi.enable = true;
-
   xdg.configFile."waybar" = {
     source = ../../configs/waybar;
     recursive = true;
