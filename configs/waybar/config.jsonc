@@ -19,7 +19,7 @@
     ],
 
     "modules-right": [
-	"network",
+	"tray",
 	"pulseaudio",
 	"bluetooth",
 	"backlight",
@@ -104,18 +104,8 @@
         "tooltip-format": "{desc}: {volume}%"
     },
 
-    "network": {
-        "format-wifi": "{icon}",
-        "format-ethernet": "󰈀",
-        "format-disconnected": "󰤭",
-        "format-icons": [
-            "󰤟",
-            "󰤢",
-            "󰤥",
-            "󰤨"
-        ],
-        "tooltip-format-wifi": "{essid}\nSignal: {signalStrength}%",
-        "tooltip-format-ethernet": "{ifname}",
-        "interval": 5
+    "tray": {
+        "icon-size": 17,
+        "spacing": 8
     }
 }
