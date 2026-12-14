@@ -22,3 +22,7 @@ waybar.target = "~/.config/theme/colors-waybar.css"
 # rofi
 rofi.template = "colors-rofi.rasi"
 rofi.target = "~/.config/theme/colors-rofi.rasi"
+
+# swaync
+swaync.template = "colors-swaync.css"
+swaync.target = "~/.config/theme/colors-swaync.css"

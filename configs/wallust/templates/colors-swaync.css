@@ -1,0 +1,18 @@
+{% set accent = color11 | strip %}
+{% set mint = "#" ~ accent[0:2] ~ accent[4:6] ~ accent[2:4] %}
+
+{% set lavender_base = color10 | strip %}
+{% set lavender = "#" ~ lavender_base[2:4] ~ lavender_base[0:2] ~ lavender_base[4:6] %}
+
+@define-color background {{background | darken(0.2)}};
+@define-color foreground {{foreground}};
+@define-color surface {{color6}};
+@define-color accent {{color11}};
+@define-color muted {{color8}};
+
+@define-color red {{color9}};
+@define-color green {{mint | lighten(0.1)}};
+@define-color yellow {{color12 | complementary | lighten(0.4)}};
+@define-color blue {{color11 | saturate(0.3) | lighten(0.3)}};
+@define-color purple {{lavender | lighten(0.3)}};
+@define-color cyan {{color9 | complementary | lighten(0.15)}};
