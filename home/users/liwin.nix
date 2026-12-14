@@ -24,13 +24,18 @@
     playerctl
     brightnessctl
     wl-clipboard
-    cliphist
     grim
     slurp
     libnotify
-    hyprpolkitagent
     networkmanagerapplet
   ];
+
+  services.hyprpolkitagent.enable = true;
+
+  services.cliphist = {
+    enable = true;
+    allowImages = true;
+  };
 
   gtk = {
     enable = true;
