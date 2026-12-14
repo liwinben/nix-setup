@@ -8,6 +8,7 @@
     ../modules/kitty.nix
     ../modules/hyprland.nix
     ../modules/awww.nix
+    ../modules/wallust.nix
   ];
 
   home.packages = with pkgs; [

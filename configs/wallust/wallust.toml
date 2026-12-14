@@ -1,0 +1,11 @@
+backend = "kmeans"
+color_space = "lch"
+palette = "softdark16"
+
+check_contrast = true
+threshold = 5
+saturation = 20
+
+[templates]
+hyprland.template = "colors-hyprland.lua"
+hyprland.target = "~/.config/theme/colors-hyprland.lua"
