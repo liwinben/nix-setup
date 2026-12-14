@@ -70,6 +70,7 @@ window#waybar {
 }
 
 /* right modules */
+#custom-notification,
 #custom-power,
 #battery,
 #backlight,
@@ -85,6 +86,7 @@ window#waybar {
 /* hover effect */
 #custom-logo:hover,
 #clock:hover,
+#custom-notification:hover,
 #custom-power:hover,
 #battery:hover,
 #backlight:hover,

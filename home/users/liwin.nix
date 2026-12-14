@@ -10,6 +10,7 @@
     ../modules/hyprland.nix
     ../modules/waybar.nix
     ../modules/wlogout.nix
+    ../modules/swaync.nix
     ../modules/awww.nix
     ../modules/wallust.nix
     ../modules/rofi.nix
