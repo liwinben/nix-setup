@@ -16,6 +16,7 @@
     ../modules/awww.nix
     ../modules/wallust.nix
     ../modules/rofi.nix
+    ../modules/notifications.nix
   ];
 
   home.packages = with pkgs; [
