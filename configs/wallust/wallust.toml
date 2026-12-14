@@ -16,6 +16,9 @@ kitty.template = "colors-kitty.conf"
 kitty.target = "~/.config/theme/colors-kitty.conf"
 
 # waybar
-# Waybar
 waybar.template = "colors-waybar.css"
 waybar.target = "~/.config/theme/colors-waybar.css"
+
+# rofi
+rofi.template = "colors-rofi.rasi"
+rofi.target = "~/.config/theme/colors-rofi.rasi"

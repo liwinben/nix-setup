@@ -1,0 +1,96 @@
+@import "/home/liwin/.config/theme/colors-rofi.rasi"
+
+* {
+    font: "JetBrainsMono Nerd Font Regular 11";
+    background-color: transparent;
+    text-color: @fg;
+}
+
+/* main window */
+window {
+    location: northwest;
+    anchor: northwest;
+
+    x-offset: 10px;
+    y-offset: 8px;
+
+    width: 400px;
+    padding: 10px;
+
+    border: 1px;
+    border-color: @border-col;
+    border-radius: 12px;
+
+    background-color: @bg;
+}
+
+/* main layout */
+mainbox {
+    spacing: 8px;
+    children: [ inputbar, listview ];
+}
+
+/* search bar */
+inputbar {
+    background-color: @search-bg;
+    border-radius: 8px;
+    padding: 9px;
+    spacing: 10px;
+
+    children: [ prompt, entry ];
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    placeholder: "Search applications...";
+    placeholder-color: @muted;
+}
+
+/* application list */
+listview {
+    lines: 7;
+    columns: 1;
+    spacing: 2px;
+
+    fixed-height: false;
+    scrollbar: false;
+    cycle: true;
+}
+
+/* application entries */
+element {
+    padding: 6px 8px;
+    spacing: 10px;
+    border-radius: 8px;
+    background-color: transparent;
+    text-color: @fg;
+}
+
+element normal.normal,
+element alternate.normal {
+    background-color: transparent;
+    text-color: @fg;
+}
+
+/* selected application */
+element selected.normal {
+    background-color: @selected-bg;
+    text-color: @selected-fg;
+}
+
+/* application icons */
+element-icon {
+    size: 20px;
+    background-color: transparent;
+    text-color: inherit;
+}
+
+/* application names */
+element-text {
+    background-color: transparent;
+    text-color: inherit;
+    vertical-align: 0.5;
+}

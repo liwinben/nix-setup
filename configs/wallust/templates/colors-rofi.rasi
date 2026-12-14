@@ -1,0 +1,11 @@
+* {
+    bg: {{background | darken(0.2)}}d9;
+    fg: {{foreground}};
+    surface: {{color6}};
+    accent: {{color11}};
+    selected-bg: {{color11}}40;
+    selected-fg: {{foreground}};
+    search-bg: {{background | darken(0.3)}}b3;
+    border-col: {{color11}}59;
+    muted: {{foreground}}99;
+}
