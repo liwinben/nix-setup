@@ -17,3 +17,9 @@ setopt hist_ignore_dups
 setopt hist_save_no_dups
 
 alias clear='clear -T xterm-256color'
+
+# file type colors
+export LS_COLORS="$(printf '%s' "$LS_COLORS" |
+    sed -E 's/(\*\.[^:=]+=)01;35/\101;91/g')"
+
+export TREE_COLORS="$LS_COLORS"

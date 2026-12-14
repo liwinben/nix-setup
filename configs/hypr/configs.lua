@@ -51,6 +51,7 @@ hl.config({
       enabled = true,
       size = 6,
       passes = 3,
+      brightness = 0.6;
       new_optimizations = true,
     },
   },
