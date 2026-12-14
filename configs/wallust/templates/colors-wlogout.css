@@ -1,0 +1,4 @@
+@define-color background {{background | darken(0.2)}};
+@define-color foreground {{foreground}};
+@define-color accent {{color11}};
+@define-color red {{color9}};

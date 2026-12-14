@@ -30,3 +30,7 @@ swaync.target = "~/.config/theme/colors-swaync.css"
 # hyprlock
 hyprlock.template = "colors-hyprlock.conf"
 hyprlock.target = "~/.config/theme/colors-hyprlock.conf"
+
+# wlogout
+wlogout.template = "colors-wlogout.css"
+wlogout.target = "~/.config/theme/colors-wlogout.css"
