@@ -19,8 +19,8 @@
     ],
 
     "modules-right": [
-	"custom/notification",
 	"tray",
+	"custom/notification",
 	"pulseaudio",
 	"backlight",
         "battery",
