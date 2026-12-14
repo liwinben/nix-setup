@@ -4,10 +4,6 @@
     font-family: "JetBrainsMono Nerd Font";
     font-size: 13px;
     font-weight: 500;
-    min-height: 0;
-    border: none;
-    box-shadow: none;
-    text-shadow: none;
 }
 
 /* floating bar */
@@ -42,6 +38,11 @@ window#waybar {
     padding: 0 10px;
     margin: 3px 2px;
     transition: all 200ms ease;
+
+    min-height: 0;
+    border: none;
+    box-shadow: none;
+    text-shadow: none;
 }
 
 #workspaces button.active {
@@ -74,7 +75,7 @@ window#waybar {
 #backlight,
 #bluetooth,
 #pulseaudio,
-#network {
+#tray {
     color: @foreground;
     font-size: 17px;
     padding: 0 10px;
@@ -90,7 +91,7 @@ window#waybar {
 #backlight:hover,
 #bluetooth:hover,
 #pulseaudio:hover,
-#network:hover {
+#tray:hover {
     background-color: alpha(@accent, 0.15);
 }
 
@@ -124,6 +125,7 @@ tooltip label {
 }
 
 #tray menu separator {
+    min-height: 1px;
     background-color: alpha(@foreground, 0.15);
     margin: 4px 8px;
 }
