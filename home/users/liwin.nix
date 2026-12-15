@@ -45,7 +45,7 @@
 
   services.cliphist = {
     enable = true;
-    allowImages = true;
+    allowImages = false;
   };
 
   gtk = {
