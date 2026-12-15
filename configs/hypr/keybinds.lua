@@ -62,3 +62,6 @@ hl.define_submap("brightness", function()
   hl.bind("D", hl.dsp.exec_cmd("brightnessctl -d intel_backlight --min-value=4800 set 5%-"), { locked = true, repeating = true })
   hl.bind("Escape", hl.dsp.submap("reset"))
 end)
+
+-- Screenshot
+hl.bind("Print", hl.dsp.exec_cmd("screenshot"))

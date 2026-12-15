@@ -20,3 +20,10 @@ hl.window_rule({
     fullscreen_state = "0 0",
     suppress_event = "fullscreen maximize",
 })
+
+-- satty floating window
+hl.window_rule({
+    match = { class = "com.gabm.satty" },
+    float = true,
+    center = true,
+})
