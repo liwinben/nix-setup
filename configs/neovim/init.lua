@@ -32,5 +32,12 @@ vim.api.nvim_set_hl(0, "Boolean", { ctermfg = 3 })
 vim.api.nvim_set_hl(0, "Type", { ctermfg = 6 })
 vim.api.nvim_set_hl(0, "Identifier", { ctermfg = 7 })
 
+-- bracket fix
+vim.api.nvim_set_hl(0, "MatchParen", {
+    ctermfg = 4,
+    bold = true,
+    underline = true,
+})
+
 -- undo history
 vim.opt.undofile = true
