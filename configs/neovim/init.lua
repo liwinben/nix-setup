@@ -31,3 +31,6 @@ vim.api.nvim_set_hl(0, "Number", { ctermfg = 3 })
 vim.api.nvim_set_hl(0, "Boolean", { ctermfg = 3 })
 vim.api.nvim_set_hl(0, "Type", { ctermfg = 6 })
 vim.api.nvim_set_hl(0, "Identifier", { ctermfg = 7 })
+
+-- undo history
+vim.opt.undofile = true
