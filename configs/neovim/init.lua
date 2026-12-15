@@ -42,5 +42,15 @@ vim.api.nvim_set_hl(0, "MatchParen", {
     underline = true,
 })
 
+-- Statusline colours
+vim.api.nvim_set_hl(0, "StatusLine", {
+    ctermfg = 5,
+    bold = true,
+})
+
+vim.api.nvim_set_hl(0, "StatusLineNC", {
+    ctermfg = 8,
+})
+
 -- undo history
 vim.opt.undofile = true
