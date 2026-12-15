@@ -4,7 +4,7 @@ hl.bind("SUPER + SHIFT + C", hl.dsp.window.kill())
 -- Lockscreen
 hl.bind("SUPER + L", hl.dsp.exec_cmd("loginctl lock-session"))
 
--- Movement
+-- Window movement
 hl.bind("SUPER + H", hl.dsp.focus({direction = "left"}))
 hl.bind("SUPER + J", hl.dsp.focus({direction = "down"}))
 hl.bind("SUPER + K", hl.dsp.focus({direction = "up"}))
