@@ -17,11 +17,11 @@
     ../modules/wallust.nix
     ../modules/rofi.nix
     ../modules/notifications.nix
+    ../modules/neovim.nix
   ];
 
   home.packages = with pkgs; [
     git
-    neovim
     tree
     jellyfin-desktop
     haruna
