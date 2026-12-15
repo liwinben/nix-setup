@@ -22,6 +22,9 @@ vim.api.nvim_set_hl(0, "CursorLineNr", {
   bold = true,
 })
 
+-- cursor appearance
+vim.opt.guicursor = "n-v-c:hor20,i-ci:ver25,r-cr:hor20,o:hor50"
+
 -- syntax colors
 vim.api.nvim_set_hl(0, "Comment", { ctermfg = 8 })
 vim.api.nvim_set_hl(0, "String", { ctermfg = 2 })
