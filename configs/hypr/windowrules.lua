@@ -26,4 +26,6 @@ hl.window_rule({
     match = { class = "com.gabm.satty" },
     float = true,
     center = true,
+    no_blur = false,
+    opacity = "1.0 override 1.0 override",
 })
