@@ -1,0 +1,20 @@
+[general]
+fullscreen = false
+early-exit = false
+initial-tool = "pointer"
+
+auto-copy = false
+copy-command = "wl-copy"
+save-after-copy = false
+
+output-filename = "/home/liwin/Pictures/Screenshots/Screenshot_%Y-%m-%d_%H-%M-%S.png"
+
+actions-on-enter = []
+actions-on-escape = ["exit"]
+actions-on-right-click = []
+
+disable-notifications = true
+
+[font]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
