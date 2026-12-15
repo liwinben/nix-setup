@@ -18,6 +18,7 @@
     ../modules/rofi.nix
     ../modules/notifications.nix
     ../modules/neovim.nix
+    ../modules/screenshot.nix
   ];
 
   home.packages = with pkgs; [
