@@ -21,3 +21,13 @@ vim.api.nvim_set_hl(0, "CursorLineNr", {
   ctermfg = 4,
   bold = true,
 })
+
+-- syntax colors
+vim.api.nvim_set_hl(0, "Comment", { ctermfg = 8 })
+vim.api.nvim_set_hl(0, "String", { ctermfg = 2 })
+vim.api.nvim_set_hl(0, "Function", { ctermfg = 4 })
+vim.api.nvim_set_hl(0, "Keyword", { ctermfg = 5 })
+vim.api.nvim_set_hl(0, "Number", { ctermfg = 3 })
+vim.api.nvim_set_hl(0, "Boolean", { ctermfg = 3 })
+vim.api.nvim_set_hl(0, "Type", { ctermfg = 6 })
+vim.api.nvim_set_hl(0, "Identifier", { ctermfg = 7 })
