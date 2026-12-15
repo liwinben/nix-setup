@@ -42,7 +42,7 @@ hl.bind("SUPER + SHIFT + J", hl.dsp.window.move({ direction = "d" }))
 -- AppLauncher
 hl.bind("SUPER + Q", hl.dsp.exec_cmd("kitty"))
 hl.bind("SUPER + B", hl.dsp.exec_cmd("brave"))
-hl.bind("SUPER + D", hl.dsp.exec_cmd("vesktop"))
+hl.bind("SUPER + D", hl.dsp.exec_cmd("vesktop --ozone-platform=x11"))
 hl.bind("SUPER + M", hl.dsp.exec_cmd("jellyfin-desktop"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("kitty -e yazi"))
 

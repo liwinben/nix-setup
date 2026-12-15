@@ -9,3 +9,14 @@ hl.layer_rule({
     blur = true,
     ignore_alpha = 0.2,
 })
+
+-- vesktop window sizing fix
+hl.window_rule({
+    name = "vesktop-fix",
+    match = {
+        class = "^(vesktop|Vesktop)$",
+    },
+    tile = true,
+    fullscreen_state = "0 0",
+    suppress_event = "fullscreen maximize",
+})
