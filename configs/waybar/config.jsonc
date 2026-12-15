@@ -49,9 +49,10 @@
     },
 
     "custom/power": {
-        "format": "󰐥",
+        "format": "⏻",
+	"align": 0.5,
         "tooltip": false,
-	"on-click": "pkill -u \"$USER\" -x wlogout || wlogout --protocol layer-shell -b 4 -T 430 -B 430 -L 240 -R 240 -c 12"
+        "on-click": "pkill -u \"$USER\" -x wlogout || wlogout --protocol layer-shell -b 4 -T 430 -B 430 -L 240 -R 240 -c 12"
     },
 
     "battery": {
@@ -61,9 +62,12 @@
             "critical": 15
         },
         "format": "{icon} {capacity}%",
-        "format-charging": "󰂄 {capacity}%",
-        "format-plugged": "󰚥 {capacity}%",
+	"align": 0.5,
+        "format-charging": " {capacity}%",
+        "format-plugged": "󱘖 {capacity}%",
+        "format-full": "󰁹 {capacity}%",
         "format-icons": [
+            "󰂎",
             "󰁺",
             "󰁻",
             "󰁼",
@@ -80,6 +84,7 @@
     "backlight": {
         "format": "{icon}",
         "format-icons": ["󰃞", "󰃟", "󰃠"],
+	"align": 0.5,
         "tooltip-format": "Brightness: {percent}%",
         "on-scroll-up": "brightnessctl -c backlight set +5%",
         "on-scroll-down": "brightnessctl -c backlight -n 5 set 5%-"
@@ -87,29 +92,33 @@
 
     "pulseaudio": {
         "format": "{icon}",
-        "format-muted": "󰝟",
-        "format-bluetooth": "󰋋",
+	"align": 0.5,
+        "format-muted": "󰖁",
+        "format-bluetooth": "",
         "format-icons": {
-            "headphone": "󰋋",
-            "default": ["󰕿", "󰖀", "󰕾"]
+            "headphone": "",
+            "hands-free": "",
+            "headset": "",
+            "default": ["", "", "󰕾", ""]
         },
-        "scroll-step": 5,
-        "tooltip-format": "{desc}: {volume}%"
+    "scroll-step": 5,
+    "tooltip-format": "{desc}: {volume}%"
     },
 
     "custom/notification": {
         "format": "{icon}",
-	"format-icons": {
+	"align": 0.5,
+        "format-icons": {
             "notification": "󱅫",
-            "none": "󰂜",
-            "dnd-notification": "󰂠",
-            "dnd-none": "󰪓",
-            "inhibited-notification": "󰂛",
-            "inhibited-none": "󰪑",
+            "none": "󰂚",
+            "dnd-notification": "󰂛",
+            "dnd-none": "󰂛",
+            "inhibited-notification": "󰂚",
+            "inhibited-none": "󰂚",
             "dnd-inhibited-notification": "󰂛",
-            "dnd-inhibited-none": "󰪑"
-	},
-	"return-type": "json",
+            "dnd-inhibited-none": "󰂛"
+        },
+        "return-type": "json",
         "exec": "swaync-client -swb",
         "on-click": "swaync-client -t -sw",
         "on-click-right": "swaync-client -d -sw",
@@ -118,13 +127,13 @@
     },
 
     "tray": {
-        "icon-size": 17,
-        "spacing": 8,
-	"reverse-direction": true,
-	"show-passive-items": false,
-	"ignore-list": ["netbird", "NetBird"],
-	"orders": {
+        "icon-size": 19,
+        "spacing": 21,
+        "reverse-direction": true,
+        "show-passive-items": false,
+        "ignore-list": ["netbird", "NetBird"],
+        "orders": {
             "nm-applet": 100
-	}
+        }
     }
 }

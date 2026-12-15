@@ -1,7 +1,9 @@
+
 @import url("/home/liwin/.config/theme/colors-waybar.css");
 
+/* global settings */
 * {
-    font-family: "JetBrainsMono Nerd Font";
+    font-family: "JetBrainsMono Nerd Font Propo";
     font-size: 13px;
     font-weight: 500;
 }
@@ -28,6 +30,7 @@ window#waybar {
     font-size: 22px;
     padding: 0 12px;
     border-radius: 8px;
+    transition: background-color 200ms ease;
 }
 
 /* workspaces */
@@ -67,20 +70,42 @@ window#waybar {
     color: @foreground;
     padding: 0 14px;
     border-radius: 8px;
+    transition: background-color 200ms ease;
 }
 
 /* right modules */
 #custom-notification,
 #custom-power,
-#battery,
 #backlight,
-#pulseaudio,
-#tray {
+#pulseaudio {
     color: @foreground;
     font-size: 17px;
-    padding: 0 10px;
+    min-width: 24px;
+    padding: 0 6px;
     border-radius: 8px;
     transition: background-color 200ms ease;
+}
+
+/* battery */
+#battery {
+    color: @foreground;
+    font-size: 17px;
+    padding: 0 6px;
+    border-radius: 8px;
+    transition: background-color 200ms ease;
+}
+
+/* system tray */
+#tray {
+    color: @foreground;
+    padding: 0 8px;
+    border-radius: 8px;
+    transition: background-color 200ms ease;
+}
+
+/* increase the size of Wi-Fi icon */
+#tray > widget:last-child > image {
+    -gtk-icon-transform: scale(1.25);
 }
 
 /* hover effect */
