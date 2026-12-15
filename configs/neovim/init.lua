@@ -11,3 +11,13 @@ vim.opt.cursorlineopt = "number"
 vim.opt.background = "dark"
 vim.opt.termguicolors = false
 vim.cmd.colorscheme("vim")
+
+-- current line number colour
+vim.api.nvim_set_hl(0, "LineNr", {
+  ctermfg = 8,
+})
+
+vim.api.nvim_set_hl(0, "CursorLineNr", {
+  ctermfg = 4,
+  bold = true,
+})
