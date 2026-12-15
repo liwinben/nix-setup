@@ -1,0 +1,58 @@
+@import url("file:///home/liwin/.config/theme/colors-waybar.css");
+
+/* Prevent overlapping background layers */
+.root,
+.inner_box,
+.outer_box,
+.toolbar,
+headerbar {
+    background: transparent;
+    color: @foreground;
+    box-shadow: none;
+}
+
+/* Window background — match SwayNC */
+window,
+window.background,
+window.root {
+    background: alpha(@background, 0.75);
+}
+
+/* Font */
+* {
+    font-family: "JetBrainsMono Nerd Font";
+}
+
+/* Toolbar buttons */
+.toolbar button {
+    background: transparent;
+    color: @foreground;
+    border-radius: 8px;
+    box-shadow: none;
+}
+
+/* Hover effect */
+.toolbar button:hover {
+    background-color: alpha(@accent, 0.15);
+}
+
+/* Selected tool */
+.toolbar button:checked {
+    background-color: @accent;
+    color: @background;
+}
+
+/* Tooltips */
+tooltip {
+    background-color: @background;
+    color: @foreground;
+    border: 1px solid alpha(@accent, 0.4);
+    border-radius: 8px;
+}
+
+/* Popovers */
+popover contents {
+    background-color: @background;
+    color: @foreground;
+    border-radius: 10px;
+}
