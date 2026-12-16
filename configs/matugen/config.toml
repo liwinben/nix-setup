@@ -10,3 +10,7 @@ cyan   = { color = "#ACE0E9", blend = true }
 [templates.kitty]
 input_path = "~/.config/matugen/templates/colors-kitty.conf"
 output_path = "~/.config/theme/colors-kitty.conf"
+
+[templates.hyprland]
+input_path = "~/.config/matugen/templates/colors-hyprland.lua"
+output_path = "~/.config/theme/colors-hyprland.lua"
