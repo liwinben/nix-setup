@@ -1,0 +1,11 @@
+[config]
+
+[config.custom_colors]
+red    = { color = "#E5A89D", blend = true }
+green  = { color = "#81D2B0", blend = true }
+yellow = { color = "#CCBBA4", blend = true }
+blue   = { color = "#85B7DC", blend = true }
+purple = { color = "#B5ABD0", blend = true }
+cyan   = { color = "#ACE0E9", blend = true }
+
+[templates]

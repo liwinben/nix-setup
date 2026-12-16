@@ -15,6 +15,7 @@
     ../modules/swaync.nix
     ../modules/awww.nix
     ../modules/wallust.nix
+    ../modules/matugen.nix
     ../modules/rofi.nix
     ../modules/notifications.nix
     ../modules/neovim.nix
