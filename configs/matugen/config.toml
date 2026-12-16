@@ -18,3 +18,7 @@ output_path = "~/.config/theme/colors-hyprland.lua"
 [templates.waybar]
 input_path = "~/.config/matugen/templates/colors-waybar.css"
 output_path = "~/.config/theme/colors-waybar.css"
+
+[templates.rofi]
+input_path = "~/.config/matugen/templates/colors-rofi.rasi"
+output_path = "~/.config/theme/colors-rofi.rasi"

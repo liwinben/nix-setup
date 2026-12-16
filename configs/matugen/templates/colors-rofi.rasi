@@ -1,0 +1,11 @@
+* {
+    bg: {{base16.base00.dark.hex}}d9;
+    fg: {{colors.on_surface.dark.hex}};
+    surface: {{base16.base01.dark.hex}};
+    accent: {{colors.primary.dark.hex}};
+    selected-bg: {{colors.primary.dark.hex}}40;
+    selected-fg: {{colors.on_surface.dark.hex}};
+    search-bg: {{base16.base00.dark.hex | lighten: -3.0}}b3;
+    border-col: {{colors.primary.dark.hex}}59;
+    muted: {{colors.on_surface.dark.hex}}99;
+}
