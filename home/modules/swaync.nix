@@ -31,7 +31,7 @@
       timeout-critical = 0;
 
       relative-timestamps = true;
-      notification-grouping = true;
+      notification-grouping = false;
       transition-time = 200;
 
       notification-visibility = {
