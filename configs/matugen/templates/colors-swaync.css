@@ -1,0 +1,12 @@
+@define-color background {{base16.base00.dark.hex}};
+@define-color foreground {{colors.on_surface.dark.hex}};
+@define-color surface {{base16.base01.dark.hex}};
+@define-color accent {{colors.primary.dark.hex}};
+@define-color muted {{colors.on_surface_variant.dark.hex}};
+
+@define-color red {{colors.red.dark.hex}};
+@define-color green {{colors.green.dark.hex}};
+@define-color yellow {{colors.yellow.dark.hex}};
+@define-color blue {{colors.blue.dark.hex}};
+@define-color purple {{colors.purple.dark.hex}};
+@define-color cyan {{colors.cyan.dark.hex}};

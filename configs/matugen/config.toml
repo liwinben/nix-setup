@@ -22,3 +22,7 @@ output_path = "~/.config/theme/colors-waybar.css"
 [templates.rofi]
 input_path = "~/.config/matugen/templates/colors-rofi.rasi"
 output_path = "~/.config/theme/colors-rofi.rasi"
+
+[templates.swaync]
+input_path = "~/.config/matugen/templates/colors-swaync.css"
+output_path = "~/.config/theme/colors-swaync.css"
