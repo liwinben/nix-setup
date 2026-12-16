@@ -2,8 +2,8 @@
 {
   home.pointerCursor = {
     enable = true;
-    package = pkgs.phinger-cursors;
-    name = "phinger-cursors-light";
+    package = pkgs.bibata-cursors;
+    name = "Bibata-Modern-Ice";
     size = 24;
 
     gtk.enable = true;
