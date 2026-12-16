@@ -14,3 +14,7 @@ output_path = "~/.config/theme/colors-kitty.conf"
 [templates.hyprland]
 input_path = "~/.config/matugen/templates/colors-hyprland.lua"
 output_path = "~/.config/theme/colors-hyprland.lua"
+
+[templates.waybar]
+input_path = "~/.config/matugen/templates/colors-waybar.css"
+output_path = "~/.config/theme/colors-waybar.css"
