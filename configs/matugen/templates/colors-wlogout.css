@@ -1,0 +1,4 @@
+@define-color background {{base16.base00.dark.hex}};
+@define-color foreground {{colors.on_surface.dark.hex}};
+@define-color accent {{colors.primary.dark.hex}};
+@define-color red {{colors.red.dark.hex}};
