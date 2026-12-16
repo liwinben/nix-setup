@@ -52,5 +52,8 @@ vim.api.nvim_set_hl(0, "StatusLineNC", {
     ctermfg = 8,
 })
 
+-- remove tilde sign
+vim.opt.fillchars:append({ eob = " " })
+
 -- undo history
 vim.opt.undofile = true
