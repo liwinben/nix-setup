@@ -7,6 +7,7 @@
     ../../modules/keyd.nix
     ../../modules/hyprland.nix
     ../../modules/desktop.nix
+    ../../modules/steam.nix
   ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
