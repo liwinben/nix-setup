@@ -1,0 +1,64 @@
+@import url("/home/liwin/.config/theme/colors-swayosd.css");
+
+/* global settings */
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* floating OSD */
+window#osd {
+    background: alpha(@background, 0.85);
+    border: 1px solid alpha(@accent, 0.35);
+    border-radius: 12px;
+    box-shadow: none;
+}
+
+/* container */
+window#osd #container {
+    margin: 12px;
+}
+
+/* volume and brightness icons */
+window#osd image {
+    color: @foreground;
+    -gtk-icon-size: 20px;
+}
+
+/* percentage */
+window#osd label {
+    color: @foreground;
+    font-weight: 500;
+}
+
+/* progress bar */
+window#osd progressbar {
+    min-width: 180px;
+    min-height: 8px;
+    background: transparent;
+    border: none;
+    border-radius: 8px;
+}
+
+/* empty progress track */
+window#osd trough {
+    min-height: 8px;
+    background: alpha(@accent, 0.20);
+    border: none;
+    border-radius: 8px;
+}
+
+/* filled progress */
+window#osd progress {
+    min-height: 8px;
+    background: @accent;
+    border: none;
+    border-radius: 8px;
+}
+
+/* muted state */
+window#osd progressbar:disabled,
+window#osd image:disabled {
+    opacity: 0.5;
+}
