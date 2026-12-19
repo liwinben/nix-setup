@@ -13,6 +13,7 @@
     ../modules/waybar.nix
     ../modules/wlogout.nix
     ../modules/swaync.nix
+    ../modules/swayosd.nix
     ../modules/awww.nix
     ../modules/wallust.nix
     ../modules/matugen.nix
