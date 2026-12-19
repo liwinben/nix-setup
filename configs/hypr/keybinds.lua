@@ -63,8 +63,8 @@ end)
 -- Brightness
 hl.bind("SUPER + ALT + B", hl.dsp.submap("brightness"))
 hl.define_submap("brightness", function()
-  hl.bind("U", hl.dsp.exec_cmd("brightnessctl -d intel_backlight set 5%+"), { locked = true, repeating = true })
-  hl.bind("D", hl.dsp.exec_cmd("brightnessctl -d intel_backlight --min-value=4800 set 5%-"), { locked = true, repeating = true })
+  hl.bind("U", hl.dsp.exec_cmd("swayosd-client --brightness raise --device intel_backlight"), { locked = true, repeating = true })
+  hl.bind("D", hl.dsp.exec_cmd("swayosd-client --brightness lower --device intel_backlight"), { locked = true, repeating = true })
   hl.bind("Escape", hl.dsp.submap("reset"))
 end)
 
