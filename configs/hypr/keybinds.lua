@@ -1,3 +1,7 @@
+-- Power buttom
+hl.bind("XF86PowerOff", hl.dsp.exec_cmd("pkill -u \"$USER\" -x wlogout || wlogout --protocol layer-shell -b 4 -T 430 -B 430 -L 240 -R 240 -c 12"))
+
+-- Close and kill windows
 hl.bind("SUPER + C", hl.dsp.window.close())
 hl.bind("SUPER + SHIFT + C", hl.dsp.window.kill())
 
