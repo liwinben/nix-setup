@@ -6,6 +6,7 @@
   services.pipewire = {
     enable = true;
     alsa.enable = true;
+    alsa.support32Bit = true;
     pulse.enable = true;
     wireplumber.enable = true;
   };
@@ -23,4 +24,13 @@
 # security
   security.polkit.enable = true;
   security.pam.services.hyprlock = {};
+
+# GPU Drivers
+  hardware.graphics = {
+    enable = true;
+    extraPackages = with pkgs; [
+      intel-media-driver
+      vpl-gpu-rt
+    ];
+  };
 }

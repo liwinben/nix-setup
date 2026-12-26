@@ -41,7 +41,12 @@
     slurp
     libnotify
     networkmanagerapplet
+    moonlight-qt
   ];
+
+  home.sessionVariables = {
+    LIBVA_DRIVER_NAME = "iHD";
+  };
 
   services.hyprpolkitagent.enable = true;
 
