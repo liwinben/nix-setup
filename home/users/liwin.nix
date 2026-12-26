@@ -21,17 +21,17 @@
     ../modules/notifications.nix
     ../modules/neovim.nix
     ../modules/screenshot.nix
+    ../modules/yazi.nix
   ];
 
   home.packages = with pkgs; [
     git
     tree
     jellyfin-desktop
-    haruna
     vesktop
+    mpv
     qbittorrent
     brave
-    yazi
     pavucontrol
     pamixer
     playerctl
