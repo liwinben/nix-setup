@@ -243,11 +243,11 @@
       },
       "locked": {
         "dir": "nix",
-        "lastModified": 1797374115,
-        "narHash": "sha256-MYTAEH+vkpXldUhSRHiNcjijgLiDlaGmnkWWBzLO0H0=",
+        "lastModified": 1798400404,
+        "narHash": "sha256-YkWwbz6iCcm6D8wDYnkbvLz7nIBaZoCS3OWt6DiVfa0=",
         "owner": "serbinjulius",
         "repo": "system",
-        "rev": "037488de1799d893b29d86bff11296381c23a5b7",
+        "rev": "7c77dfa9cb3c4e3852244219ca834d5bfe0a6007",
         "type": "github"
       },
       "original": {

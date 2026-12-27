@@ -28,7 +28,7 @@
 	    ];
 	  };
 	}
-	{ home-manager.users.liwin.home.packages = [ serbinjulius.packages.x86_64-linux.navitui ]; }
+	{ home-manager.users.liwin.home.packages = with serbinjulius.packages.x86_64-linux; [ navitui nightjar ]; }
       ];
     };
   };
