@@ -43,6 +43,7 @@
     networkmanagerapplet
     moonlight-qt
     bluetui
+    lutris
   ];
 
   home.sessionVariables = {
