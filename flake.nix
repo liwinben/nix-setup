@@ -31,5 +31,11 @@
 	{ home-manager.users.liwin.home.packages = with serbinjulius.packages.x86_64-linux; [ navitui nightjar ]; }
       ];
     };
+    nixosConfigurations.chomusuke = nixpkgs.lib.nixosSystem {
+      system = "x86_64-linux";
+      modules = [
+        ./hosts/chomusuke/configuration.nix
+      ];
+    };
   };
 }
