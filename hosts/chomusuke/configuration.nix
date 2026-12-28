@@ -6,6 +6,8 @@
       ../../modules/fonts.nix
       ../../modules/vpn.nix
       ../../modules/ssh.nix
+      ../../modules/moonshine.nix
+      ../../modules/steam.nix
     ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -25,6 +27,11 @@
   };
 
   programs.zsh.enable = true;
+
+  hardware.graphics = {
+    enable = true;
+    enable32Bit = true;
+  };
 
   time.timeZone = "Asia/Kolkata";
 
