@@ -49,6 +49,7 @@ hl.bind("SUPER + B", hl.dsp.exec_cmd("brave"))
 hl.bind("SUPER + D", hl.dsp.exec_cmd("vesktop --ozone-platform=x11"))
 hl.bind("SUPER + M", hl.dsp.exec_cmd("jellyfin-desktop"))
 hl.bind("SUPER + F", hl.dsp.exec_cmd("kitty -e yazi"))
+hl.bind("ALT + B", hl.dsp.exec_cmd("kitty -e bluetui"))
 hl.bind("SUPER + S", hl.dsp.exec_cmd("steam"))
 
 -- Volume

@@ -42,6 +42,7 @@
     libnotify
     networkmanagerapplet
     moonlight-qt
+    bluetui
   ];
 
   home.sessionVariables = {
