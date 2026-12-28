@@ -35,6 +35,16 @@
       system = "x86_64-linux";
       modules = [
         ./hosts/chomusuke/configuration.nix
+	home-manager.nixosModules.home-manager
+	{
+          home-manager.useGlobalPkgs = true;
+	  home-manager.useUserPackages = true;
+	  home-manager.users.touka = {
+            imports = [
+              ./home/users/touka.nix
+	    ];
+	  };
+	}
       ];
     };
   };

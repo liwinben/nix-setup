@@ -3,6 +3,7 @@
 {
   imports = [
       ./hardware-configuration.nix
+      ../../modules/fonts.nix
       ../../modules/vpn.nix
       ../../modules/ssh.nix
     ];
