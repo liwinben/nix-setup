@@ -3,6 +3,8 @@
 {
   imports = [
       ./hardware-configuration.nix
+      ../../modules/vpn.nix
+      ../../modules/ssh.nix
     ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
