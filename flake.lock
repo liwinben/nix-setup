@@ -68,6 +68,23 @@
         "type": "github"
       }
     },
+    "ferriscope": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1798443427,
+        "narHash": "sha256-9ifoBjeRwdoWqRz0iisiTHLJ0xyuKpUP/0teAmsC3tk=",
+        "owner": "hgaiser",
+        "repo": "ferriscope",
+        "rev": "4d0ed08da10c18028fb8078f8d44e953f1c6aa65",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hgaiser",
+        "ref": "v0.8.1",
+        "repo": "ferriscope",
+        "type": "github"
+      }
+    },
     "firefox-gnome-theme": {
       "flake": false,
       "locked": {
@@ -148,11 +165,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797414674,
-        "narHash": "sha256-thQ5ByiHf5zinfMJowaRq2KdJ9BIi/bqYUQ6l2/ZwkY=",
+        "lastModified": 1798514847,
+        "narHash": "sha256-3JEi7V0iguDOFAt252uRymEme2RdtOt9zOkLywt3ktw=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "e101d9a9c6366e12006d2e540d8491b6396fe568",
+        "rev": "eb92f53d53ba13dfb5066c8441e845a808005fd5",
         "type": "github"
       },
       "original": {
@@ -182,13 +199,34 @@
         "type": "github"
       }
     },
+    "moonshine": {
+      "inputs": {
+        "ferriscope": "ferriscope",
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798499819,
+        "narHash": "sha256-W0nB6ciQOrw0P72t7RlnRAf8zffYWmjH75NxFPOOy3g=",
+        "owner": "hgaiser",
+        "repo": "moonshine",
+        "rev": "5683393dd61e44d327e152fac2f849d75a08ba06",
+        "type": "github"
+      },
+      "original": {
+        "owner": "hgaiser",
+        "repo": "moonshine",
+        "type": "github"
+      }
+    },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1797333387,
-        "narHash": "sha256-9v7b6pvlx1WyNgmmyRbquy/NZUev21epOQBK3x6jFUM=",
+        "lastModified": 1798271609,
+        "narHash": "sha256-RyqXT19cGiIB62mtaHsO+FqelbvC+LbF0q211xQyCxY=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0e38b80e89954d74990f056730ca713b6d95cdd6",
+        "rev": "08188e72276848880a783b2a36619fe3766f3173",
         "type": "github"
       },
       "original": {
@@ -228,6 +266,7 @@
     "root": {
       "inputs": {
         "home-manager": "home-manager",
+        "moonshine": "moonshine",
         "nixpkgs": "nixpkgs",
         "serbinjulius": "serbinjulius"
       }
@@ -243,11 +282,11 @@
       },
       "locked": {
         "dir": "nix",
-        "lastModified": 1798400404,
-        "narHash": "sha256-YkWwbz6iCcm6D8wDYnkbvLz7nIBaZoCS3OWt6DiVfa0=",
+        "lastModified": 1798493619,
+        "narHash": "sha256-Gp7vVM3Ex8SyShakfKWp5v0YnrgDBn5Xm285IyT4/YE=",
         "owner": "serbinjulius",
         "repo": "system",
-        "rev": "7c77dfa9cb3c4e3852244219ca834d5bfe0a6007",
+        "rev": "2f0393da06aaf420eafbb3c5f4b13918c34511a4",
         "type": "github"
       },
       "original": {
