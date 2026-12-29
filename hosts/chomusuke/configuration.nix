@@ -19,6 +19,12 @@
 
   networking.hostName = "chomusuke";
   networking.networkmanager.enable = true;
+  networking.networkmanager.ensureProfiles.profiles."Wired connection 1" = {
+    connection.id = "Wired connection 1";
+    connection.type = "ethernet";
+    connection.interface-name = "enp13s0";
+    ethernet.wake-on-lan = 64;
+  };
 
   users.users.touka = {
     isNormalUser = true;
