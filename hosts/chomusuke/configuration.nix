@@ -15,6 +15,7 @@
   environment.systemPackages = with pkgs; [
     git
     neovim
+    tree
   ];
 
   networking.hostName = "chomusuke";
@@ -28,6 +29,7 @@
 
   users.users.touka = {
     isNormalUser = true;
+    uid = 1000;
     extraGroups = [ "wheel" "networkmanager" ];
     shell = pkgs.zsh;
   };

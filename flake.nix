@@ -7,13 +7,18 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    moonshine = {
+      url = "github:hgaiser/moonshine";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     serbinjulius = {
       url = "github:serbinjulius/system?dir=nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };
 
-  outputs = { self, nixpkgs, home-manager, serbinjulius, ... }: {
+  outputs = { self, nixpkgs, home-manager, moonshine, serbinjulius, ... }: {
     nixosConfigurations.laptop = nixpkgs.lib.nixosSystem {
       system = "x86_64-linux";
       modules = [
@@ -35,6 +40,7 @@
       system = "x86_64-linux";
       modules = [
         ./hosts/chomusuke/configuration.nix
+	moonshine.nixosModules.moonshine
 	home-manager.nixosModules.home-manager
 	{
           home-manager.useGlobalPkgs = true;
