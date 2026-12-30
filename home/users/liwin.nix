@@ -44,6 +44,7 @@
     moonlight-qt
     bluetui
     lutris
+    unar
   ];
 
   home.sessionVariables = {
