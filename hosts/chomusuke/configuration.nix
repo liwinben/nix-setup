@@ -8,6 +8,7 @@
       ../../modules/ssh.nix
       ../../modules/moonshine.nix
       ../../modules/steam.nix
+      ../../modules/docker.nix
     ];
 
   nix.settings.experimental-features = [ "nix-command" "flakes" ];
@@ -31,7 +32,7 @@
   users.users.touka = {
     isNormalUser = true;
     uid = 1000;
-    extraGroups = [ "wheel" "networkmanager" ];
+    extraGroups = [ "wheel" "networkmanager" "docker" ];
     shell = pkgs.zsh;
   };
 # mount 
