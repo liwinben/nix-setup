@@ -16,6 +16,7 @@
     git
     neovim
     tree
+    lutris
   ];
 
   networking.hostName = "chomusuke";
