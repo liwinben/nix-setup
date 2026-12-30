@@ -33,6 +33,12 @@
     extraGroups = [ "wheel" "networkmanager" ];
     shell = pkgs.zsh;
   };
+# mount 
+  fileSystems."/data" = {
+    device = "/dev/disk/by-uuid/cdfab2aa-4e50-45ad-990f-42375f24a322";
+    fsType = "ext4";
+    options = [ "nofail" ];
+  };
 
   programs.zsh.enable = true;
 
