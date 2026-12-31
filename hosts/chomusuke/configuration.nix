@@ -6,7 +6,7 @@
       ../../modules/fonts.nix
       ../../modules/vpn.nix
       ../../modules/ssh.nix
-      ../../modules/moonshine.nix
+      ../../modules/chomusuke/moonshine.nix
       ../../modules/steam.nix
       ../../modules/docker.nix
     ];
